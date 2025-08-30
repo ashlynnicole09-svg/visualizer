@@ -1,0 +1,1 @@
+Floor Visualizer v3-safe — use this build to isolate issues. No OpenCV, extra logging, safe mode, reset button.
